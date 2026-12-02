@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="488.0" prefWidth="790.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="edu.utsa.cs3443.fasttrack_projectdemo_javafx.ReminderListController">
+   <children>
+      <VBox prefHeight="200.0" prefWidth="100.0">
+         <children>
+            <HBox alignment="CENTER_LEFT" prefHeight="83.0" prefWidth="790.0">
+               <children>
+                  <Label fx:id="FastTrackLabel" prefHeight="60.0" prefWidth="253.0" text="FastTrack">
+                     <font>
+                        <Font name="Britannic Bold" size="36.0" />
+                     </font>
+                     <graphic>
+                        <ImageView fitHeight="60.0" fitWidth="73.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/blucar.jpg" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Label>
+                  <Label alignment="CENTER" prefHeight="35.0" prefWidth="230.0" text="View All Reminders" textFill="#898989">
+                     <opaqueInsets>
+                        <Insets />
+                     </opaqueInsets>
+                     <font>
+                        <Font name="Arial Rounded MT Bold" size="24.0" />
+                     </font></Label>
+                  <ImageView fitHeight="52.0" fitWidth="63.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../images/clock.jpg" />
+                     </image>
+                  </ImageView>
+               </children>
+               <VBox.margin>
+                  <Insets bottom="10.0" />
+               </VBox.margin>
+               <opaqueInsets>
+                  <Insets left="100.0" />
+               </opaqueInsets>
+               <padding>
+                  <Insets left="20.0" top="20.0" />
+               </padding>
+            </HBox>
+         </children>
+         <opaqueInsets>
+            <Insets left="50.0" right="50.0" />
+         </opaqueInsets>
+      </VBox>
+      <Label fx:id="currUserLabel" />
+      <HBox prefHeight="610.0" prefWidth="625.0">
+         <children>
+            <VBox prefHeight="394.0" prefWidth="172.0">
+               <children>
+                  <HBox prefHeight="10.0" prefWidth="152.0">
+                     <children>
+                        <Button fx:id="viewButton" mnemonicParsing="false" onAction="#viewButtonClick" prefHeight="26.0" prefWidth="124.0" text="View Information" />
+                     </children>
+                     <VBox.margin>
+                        <Insets left="20.0" top="13.0" />
+                     </VBox.margin>
+                  </HBox>
+                  <HBox prefHeight="64.0" prefWidth="172.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#removeReminderClick" prefHeight="16.0" prefWidth="126.0" text="Delete Reminder" textFill="RED">
+                           <HBox.margin>
+                              <Insets left="20.0" top="20.0" />
+                           </HBox.margin>
+                        </Button>
+                     </children>
+                  </HBox>
+                  <HBox alignment="TOP_CENTER" prefHeight="54.0" prefWidth="172.0">
+                     <children>
+                        <Label fx:id="viewError" prefHeight="32.0" prefWidth="144.0" textFill="#1500ff" />
+                     </children>
+                  </HBox>
+                  <HBox alignment="BOTTOM_LEFT" prefHeight="204.0" prefWidth="172.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#backClick" prefHeight="32.0" prefWidth="82.0" text="Back" textFill="#fa0404">
+                           <HBox.margin>
+                              <Insets left="20.0" />
+                           </HBox.margin>
+                        </Button>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox prefHeight="394.0" prefWidth="558.0">
+               <children>
+                  <ScrollPane prefHeight="355.0" prefWidth="558.0">
+                     <content>
+                        <TableView fx:id="vehicleTable" prefHeight="444.0" prefWidth="532.0">
+                          <columns>
+                            <TableColumn fx:id="nameColumn" prefWidth="182.79998475313187" text="Name" />
+                            <TableColumn fx:id="dateColumn" minWidth="0.0" prefWidth="71.5999755859375" text="Due Date" />
+                              <TableColumn fx:id="locationColumn" prefWidth="139.0000457763672" text="Location" />
+                              <TableColumn fx:id="IDColumn" prefWidth="137.5999755859375" text="Reminder ID" />
+                          </columns>
+                        </TableView>
+                     </content>
+                  </ScrollPane>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <VBox prefHeight="44.0" prefWidth="790.0">
+         <children>
+            <HBox alignment="CENTER" prefHeight="55.0" prefWidth="790.0" />
+         </children>
+      </VBox>
+   </children>
+</VBox>
